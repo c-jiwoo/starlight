@@ -101,3 +101,7 @@ ai/outputs/
 !/exec/
 !/exec/env/
 !/exec/env/*.env.example
+
+# Local development tool settings
+/.claude/
+/.codex/
